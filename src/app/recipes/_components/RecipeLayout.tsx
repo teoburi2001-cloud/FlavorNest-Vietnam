@@ -19,7 +19,7 @@ export type RecipeData = {
     slug: string;
     title: string;
     subtitle: string;
-    category: 'DESSERT' | 'VEGETARIAN' | 'MAIN COURSE' | 'APPETIZER';
+    category: 'DESSERT' | 'VEGETARIAN' | 'MAIN COURSE' | 'APPETIZER' | 'SOUP' | 'SEAFOOD' | 'RICE' | 'CONDIMENT';
     difficulty: 'Easy' | 'Medium' | 'Hard';
     totalTime: string;
     rating: number;
